@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- 
+        Name: Naziya Poole
+        File: contact.html
+        Date: 09/17/2025
+    -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Naziya Poole</title>
+    <link rel="stylesheet" href="css/mystyles.css">
+</head>
+<body>
+    <header>
+    <nav>
+        <ul>
+            <a href="originalindex.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="projects.html">Projects</a>
+            <a href="contact.html">Contact</a>
+        </ul>
+    </nav>
+	
+	</header>
+	
+    <main>
+        <!-- Contact Info -->
+        <section id="contact">
+            <h2>📧 Get in Touch</h2>
+            <p>If you’d like to collaborate, network, or just say hello, feel free to reach out!</p>
+            <ul>
+                <li>Email: <a href="mailto:njpoole@aggies.ncat.edu">njpoole@aggies.ncat.edu</a></li>
+                <li>Phone: (336) 210-9720</li>
+                <li>Location: Greensboro, NC</li>
+            </ul>
+        </section>
+
+        <!-- Contact Form -->
+        <section id="contact-form">
+            <h2>💌 Send a Message</h2>
+            <form id="contactForm" action="mailto:njpoole@aggies.ncat.edu" method="post" enctype="text/plain">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" placeholder="Your Name" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" placeholder="Your Email" required>
+
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" rows="6" placeholder="Your Message" required></textarea>
+
+                <button type="submit">Send ✨</button>
+            </form>
+
+            <!-- Success GIF -->
+            <img id="successGif" src="images/spongebob.gif" alt="Success!">
+        </section>
+
+        <!-- Map -->
+        <section>
+            <h2>📍 Find Me</h2>
+            <iframe 
+                class="map"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3311.887065950242!2d-79.81973642425886!3d36.097081272448665!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8853180ab6733dbb%3A0x4a61fdd313cc5b88!2sGTCC%20Greensboro%20Campus!5e0!3m2!1sen!2sus!4v1694966800000!5m2!1sen!2sus" 
+                width="100%" 
+                height="350" 
+                style="border:1;" 
+                allowfullscreen 
+                loading="lazy">
+            </iframe>
+        </section>
+    </main>
+
+    <footer>
+        <p>© Copyright 2025. All Rights Reserved.</p>
+        <p>Want to collaborate? Send me a message! ✨</p>
+        <p><a href="mailto:njpoole@aggies.ncat.edu">njpoole@aggies.ncat.edu</a></p>
+        <center><img src="images/inside out.gif" alt="Fun gif" class="footer-gif"></center>
+    </footer>
+
+    <!-- Success GIF Script -->
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', function(event) {
+            event.preventDefault(); 
+            
+            const gif = document.getElementById('successGif');
+            gif.style.opacity = 1; 
+
+            setTimeout(() => {
+                gif.style.opacity = 0; 
+            }, 8000);
+        });
+    </script>
+</body>
+</html>
